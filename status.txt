@@ -1,0 +1,40 @@
+21:57:46 budget (App token, limit 15000): core 13966, graphql 9935, queue 39218, busy 24/54
+21:57:46 review disk: 31270 MB free, checkout budget 56
+21:57:46 budget pace: 16 calls/min, 27 min to reset, slots allowed 54
+21:57:56 merger: prepared sparse checkout for slot 21
+21:57:56 merger: prepared sparse checkout for slot 22
+21:58:01 budget (App token, limit 15000): core 13962, graphql 9935, queue 39221, busy 24/54
+21:58:01 review disk: 31233 MB free, checkout budget 56
+21:58:02 budget pace: 16 calls/min, 27 min to reset, slots allowed 54
+21:58:06 merger: prepared sparse checkout for slot 23
+21:58:16 budget (App token, limit 15000): core 13955, graphql 9935, queue 39221, busy 27/54
+21:58:16 review disk: 31238 MB free, checkout budget 56
+21:58:16 budget pace: 20 calls/min, 27 min to reset, slots allowed 54
+21:58:21 merger: prepared sparse checkout for slot 24
+21:58:21 merger: prepared sparse checkout for slot 25
+21:58:31 budget (App token, limit 15000): core 13944, graphql 9935, queue 39219, busy 28/54
+21:58:31 review disk: 31193 MB free, checkout budget 56
+21:58:31 budget pace: 28 calls/min, 26 min to reset, slots allowed 54
+21:58:34 merger: prepared sparse checkout for slot 26
+21:58:43 merger: prepared sparse checkout for slot 27
+21:58:46 budget (App token, limit 15000): core 13932, graphql 9933, queue 39219, busy 29/54
+21:58:46 review disk: 31156 MB free, checkout budget 56
+21:58:46 budget pace: 34 calls/min, 26 min to reset, slots allowed 54
+21:59:01 merger: prepared sparse checkout for slot 28
+21:59:02 budget (App token, limit 15000): core 13921, graphql 9932, queue 39219, busy 31/54
+21:59:02 review disk: 31114 MB free, checkout budget 56
+21:59:02 budget pace: 36 calls/min, 26 min to reset, slots allowed 54
+21:59:07 merger: prepared sparse checkout for slot 33
+21:59:15 merger: prepared sparse checkout for slot 29
+21:59:16 budget (App token, limit 15000): core 13912, graphql 9932, queue 39224, busy 32/54
+21:59:16 review disk: 31070 MB free, checkout budget 56
+21:59:16 budget pace: 36 calls/min, 26 min to reset, slots allowed 54
+21:59:16 credit backfill: #104440 pending (step_not_registered_yet, 3 failure(s))
+21:59:17 writer head: use #121070 matched=yes ms=324
+21:59:17 credit backfill: #108265 pending (step_not_registered_yet, 3 failure(s))
+21:59:20 credit backfill: #111484 pending (step_not_registered_yet, 3 failure(s))
+21:59:21 credit backfill: #120066 pending (step_not_registered_yet, 3 failure(s))
+21:59:22 credit backfill: #120087 pending (step_not_registered_yet, 3 failure(s))
+21:59:22 credit backfill: 2026-12-01-merged-first: 84 done, 0 final, 0 given up, 13 left
+21:59:25 merger: prepared sparse checkout for slot 35
+21:59:25 merger: prepared sparse checkout for slot 36
